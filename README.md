@@ -1,8 +1,12 @@
-# React + Vite
+# Pelle's Automotive
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for Pelle's Automotive in Frazer, PA: https://www.pellesautomotive.com
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Next.js (App Router), TypeScript, Tailwind CSS 4. Deployed on Vercel.
+
+What the family still has to send is listed in [CONTENT-REQUEST.md](CONTENT-REQUEST.md).
