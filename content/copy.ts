@@ -77,6 +77,9 @@ const en = {
   reviews: {
     title: "What customers say",
     more: "Read all reviews on SureCritic",
+    outOf: "out of 5",
+    count: "reviews on SureCritic",
+    asOf: "As of",
     prev: "Previous reviews",
     next: "More reviews",
   },
@@ -226,6 +229,9 @@ const es: Copy = {
   reviews: {
     title: "Lo que dicen los clientes",
     more: "Lea todas las reseñas en SureCritic",
+    outOf: "de 5",
+    count: "reseñas en SureCritic",
+    asOf: "Datos de",
     prev: "Reseñas anteriores",
     next: "Más reseñas",
   },

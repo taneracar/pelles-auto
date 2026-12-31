@@ -48,5 +48,5 @@ Please make sure everyone is happy to be on the website.
 19. Do you still keep service records customers can ask about?
 20. Which payment types do you take? Do you offer financing?
 21. Is anything on the services list no longer offered, or missing?
-22. Is it OK to show the five SureCritic reviews on the home page?
+22. Is it OK to show the five SureCritic reviews and your SureCritic score on the home page?
 23. Is there a larger version of the logo (AI, EPS, SVG or PDF)?
