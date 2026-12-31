@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/i18n";
 
-/** Overall score on SureCritic, copied by hand: update all three together. */
-export const score = { average: 5, count: 1184, checked: "2026-12-31" };
+/** Overall score on SureCritic, copied by hand on 2026-12-31. */
+export const score = { average: 5, count: 1184 };
 
 /** Customer reviews carried over from the previous site (source: SureCritic). */
 export const reviews: { name: string; place?: string; car: string; text: Record<Lang, string> }[] = [

@@ -9,7 +9,6 @@ import { shop } from "@/lib/shop";
 export function Reviews({ lang }: { lang: Lang }) {
   const t = copy[lang].reviews;
   const number = (n: number, digits = 0) => n.toLocaleString("en-US", { minimumFractionDigits: digits });
-  const checked = new Date(score.checked).toLocaleDateString(lang === "es" ? "es-US" : "en-US", { month: "long", year: "numeric", timeZone: "UTC" });
   const rail = useRef<HTMLUListElement>(null);
   const move = (dir: number) => {
     const el = rail.current;
@@ -24,14 +23,13 @@ export function Reviews({ lang }: { lang: Lang }) {
           <a href={shop.surecritic} target="_blank" rel="noopener" data-in className="group mt-8 flex items-center gap-5">
             <span className="text-6xl font-extrabold tracking-tight text-blue tabular-nums">{number(score.average, 1)}</span>
             <span>
-              <span className="flex gap-1 text-blue" aria-hidden>
+              <span className="flex gap-1 text-yellow" aria-hidden>
                 {[1, 2, 3, 4, 5].map((n) => (
                   <svg key={n} viewBox="0 0 24 24" className={`size-6 ${n > Math.round(score.average) ? "opacity-25" : ""}`} fill="currentColor"><path d="M12 1.8l3.1 6.6 7.200.9-5.300 5 1.400 7.200L12 17.900l-6.400 3.600L7 14.300l-5.300-5 7.200-.9z" /></svg>
                 ))}
               </span>
               <span className="sr-only">{t.outOf}. </span>
               <b className="mt-1.5 block underline decoration-blue/30 decoration-2 underline-offset-4 transition-colors group-hover:decoration-blue">{number(score.count)} {t.count}</b>
-              <span className="block text-sm">{t.asOf} {checked}</span>
             </span>
           </a>
         </div>
