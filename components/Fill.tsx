@@ -15,7 +15,7 @@ export function Fill({ lang, text }: { lang: Lang; text: Fillable }) {
 
 /** A photo, or a labelled blank that says which photo belongs here. */
 export function Photo({
-  lang, slot, sizes, className = "", preload, align = "start",
+  lang, slot, sizes, className = "", preload, align = "start", open,
 }: {
   lang: Lang;
   slot: PhotoSlot;
@@ -23,9 +23,11 @@ export function Photo({
   className?: string;
   preload?: boolean;
   align?: "start" | "end";
+  /** Opens like a shop door: on scroll, or right away for photos at the top. */
+  open?: "now" | "scroll";
 }) {
   return (
-    <div className={`relative overflow-hidden bg-sky ${className}`}>
+    <div data-photo={open} className={`relative overflow-hidden bg-sky ${className}`}>
       {slot.src ? (
         <Image src={slot.src} alt={slot.alt[lang]} fill sizes={sizes} preload={preload} className="object-cover" />
       ) : (

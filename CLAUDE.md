@@ -14,6 +14,7 @@ Website for Pelle's Automotive (auto repair shop). Static pages, no backend; bot
 - **Content**: `content/services.ts`, `content/reviews.ts`, `content/history.ts`. Address, phone, hours and EmailJS IDs are in `lib/shop.ts`.
 - **History page**: text marked `todo(...)` and photos without `src` render as labelled blanks. Never fill them with invented facts; they come from the family (`CONTENT-REQUEST.md`). When everything is in, set `historyReady = true` to let Google index the page.
 - **Booking rules** (`lib/booking.ts`): weekdays only, at least one week out.
-- **Lift scene**: `LiftScene.tsx` tracks scroll, `CarOnLift.tsx` is the drawing. The order of `services` sets the lift height.
-- **Motion**: Lenis for smooth scrolling, CSS scroll-driven animations for `.rise` and `.drift`. Everything stays visible without support and is off under reduced motion.
+- **Lift scene**: `CarOnLift.tsx` is the drawing (one group per service, lit by `active`), `LiftScene.tsx` moves it with the scroll on the home page, `CloseUp.tsx` zooms in on one system on the services page.
+- **Motion**: GSAP (ScrollTrigger, SplitText) driven by data attributes; see the list at the top of `components/Motion.tsx`. Lenis does the smooth scrolling. `template.tsx` plays the shop-door transition between pages. Everything is off under reduced motion and nothing stays hidden if the script fails.
+- **Logo**: `components/Logo.tsx`, redrawn as vectors. Files for other uses are `public/logo.svg` (white) and `public/logo-blue.svg`.
 - **Look**: lift blue, white and lift-arm yellow, Archivo in a wide cut. Tokens are in `app/globals.css`.

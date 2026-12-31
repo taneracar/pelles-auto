@@ -17,7 +17,7 @@ export function Reviews({ lang }: { lang: Lang }) {
   return (
     <section id="reviews" className="band overflow-clip bg-sky">
       <div className="wrap flex flex-wrap items-end justify-between gap-6">
-        <h2>{t.title}</h2>
+        <h2 data-split>{t.title}</h2>
         <div className="flex gap-3">
           {([[-1, t.prev, "M19 12H5m6-6-6 6 6 6"], [1, t.next, "M5 12h14m-6-6 6 6-6 6"]] as const).map(([dir, label, d]) => (
             <button key={dir} type="button" aria-label={label} onClick={() => move(dir)} className="grid size-13 place-items-center rounded-md bg-blue text-white transition-colors hover:bg-deep">
@@ -27,7 +27,7 @@ export function Reviews({ lang }: { lang: Lang }) {
         </div>
       </div>
       <div className="wrap mt-12">
-        <ul ref={rail} tabIndex={0} aria-label={t.title} className="rail -mr-[50vw] pr-[50vw]">
+        <ul ref={rail} data-stagger tabIndex={0} aria-label={t.title} className="rail -mr-[50vw] pr-[50vw]">
           {reviews.map((r) => (
             <li key={r.name} className="flex flex-col justify-between gap-8 border-l-2 border-blue/25 pr-10 pl-6">
               <blockquote className="text-xl leading-snug">{r.text[lang]}</blockquote>

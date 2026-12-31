@@ -12,7 +12,7 @@ export function ContactForm({ lang }: { lang: Lang }) {
   if (form.state === "sent") return <Sent title={t.sent} text={t.sentText} again={t.again} onAgain={form.reset} />;
 
   return (
-    <form className="grid gap-5" onSubmit={(e) => { e.preventDefault(); form.send(fieldsOf(e.currentTarget)); }}>
+    <form data-stagger className="grid gap-5" onSubmit={(e) => { e.preventDefault(); form.send(fieldsOf(e.currentTarget)); }}>
       <h2 className="mb-2">{t.form}</h2>
       <label className="field">{t.name}<input name="name" required autoComplete="name" className="input" /></label>
       <div className="grid gap-5 sm:grid-cols-2">

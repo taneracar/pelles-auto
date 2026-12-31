@@ -18,10 +18,10 @@ export default async function Appointments({ params }: PageProps<"/[lang]/appoin
       <section className="bg-blue text-white">
         <div className="wrap flex flex-wrap items-end justify-between gap-8 pt-[clamp(48px,6vw,88px)] pb-12">
           <div className="max-w-2xl">
-            <h1>{t.appointments.title}</h1>
-            <p className="mt-5 text-xl">{t.appointments.text}</p>
+            <h1 data-split="now">{t.appointments.title}</h1>
+            <p data-in="now" className="mt-5 text-xl">{t.appointments.text}</p>
           </div>
-          <a href={shop.tel} className="btn btn-line">{shop.phone}</a>
+          <a href={shop.tel} data-in="now" className="btn btn-line">{shop.phone}</a>
         </div>
       </section>
       <div className="wrap py-[clamp(48px,6vw,96px)]"><BookingForm lang={lang} /></div>

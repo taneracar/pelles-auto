@@ -2,6 +2,7 @@ import Link from "next/link";
 import { copy } from "@/content/copy";
 import { href, type Lang } from "@/lib/i18n";
 import { shop } from "@/lib/shop";
+import { FooterMark } from "./FooterMark";
 
 export function Footer({ lang }: { lang: Lang }) {
   const t = copy[lang];
@@ -12,7 +13,7 @@ export function Footer({ lang }: { lang: Lang }) {
     ["/contact_us", t.nav.contact],
   ];
   return (
-    <footer className="bg-deep text-white">
+    <footer className="overflow-clip bg-deep text-white">
       <div className="wrap grid gap-12 py-16 md:grid-cols-[1.6fr_1fr_1fr]">
         <div>
           <h2 className="text-[1.35rem]!">{t.footer.visit}</h2>
@@ -39,6 +40,7 @@ export function Footer({ lang }: { lang: Lang }) {
           </ul>
         </div>
       </div>
+      <FooterMark />
       <p className="wrap pb-10 text-[15px] text-white/75">© {new Date().getFullYear()} {shop.name}. {t.footer.rights}</p>
     </footer>
   );

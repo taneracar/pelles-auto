@@ -19,16 +19,16 @@ export default async function Contact({ params }: PageProps<"/[lang]/contact_us"
       <section className="bg-blue text-white">
         <div className="wrap grid gap-12 pt-[clamp(48px,6vw,88px)] pb-14 lg:grid-cols-[1.3fr_1fr_1fr] lg:items-end">
           <div>
-            <h1>{t.contact.title}</h1>
-            <p className="mt-5 text-xl">{t.contact.text}</p>
-            <a href={shop.tel} className="mt-6 inline-block text-4xl font-bold tracking-tight text-yellow tabular-nums">{shop.phone}</a>
+            <h1 data-split="now">{t.contact.title}</h1>
+            <p data-in="now" className="mt-5 text-xl">{t.contact.text}</p>
+            <a href={shop.tel} data-in="now" className="mt-6 inline-block text-4xl font-bold tracking-tight text-yellow tabular-nums">{shop.phone}</a>
           </div>
-          <div>
+          <div data-in="now">
             <h2 className="mb-2 text-[1.35rem]!">{t.contact.address}</h2>
             <address className="not-italic">{shop.street}<br />{shop.city}, {shop.state} {shop.zip}</address>
             <a href={shop.directions} target="_blank" rel="noopener" className="link mt-3 inline-block">{t.status.directions}</a>
           </div>
-          <div>
+          <div data-in="now">
             <h2 className="mb-2 text-[1.35rem]!">{t.contact.hours}</h2>
             <ShopStatus lang={lang} />
             <p>{t.contact.weekend}</p>

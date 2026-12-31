@@ -58,14 +58,14 @@ export function BookingForm({ lang }: { lang: Lang }) {
             )}
           </div>
           {first && month && (
-            <div className="mt-4 grid max-w-[520px] grid-cols-7 gap-1 text-center">
+            <div key={offset} className="mt-4 grid max-w-[520px] grid-cols-7 gap-1 text-center">
               {Array.from({ length: 7 }, (_, i) => (
                 <span key={i} aria-hidden className="py-2 text-sm text-soft">{new Date(2023, 0, i + 1).toLocaleDateString(locale, { weekday: "short" })}</span>
               ))}
               {monthGrid(month.getFullYear(), month.getMonth()).map((d, i) =>
                 d ? (
                   <button
-                    key={i} type="button" className="day"
+                    key={i} type="button" className="day" style={{ "--i": i } as React.CSSProperties}
                     disabled={d < first || isWeekend(d)}
                     aria-pressed={isoDay(d) === day}
                     aria-label={long(d)}
@@ -89,7 +89,7 @@ export function BookingForm({ lang }: { lang: Lang }) {
         </label>
       </div>
 
-      <div className="grid content-start gap-5">
+      <div data-stagger className="grid content-start gap-5">
         <label className="field">{t.service}
           <small id="service-hint">{t.serviceHint}</small>
           <input name="service" required aria-describedby="service-hint" className="input" />

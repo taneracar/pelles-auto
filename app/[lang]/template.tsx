@@ -1,12 +1,18 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { Motion } from "@/components/Motion";
 
 let visited = false;
 
-/** Re-mounts on every navigation, so each new page eases in. The first page is there at once. */
+/** Re-mounts on every navigation: a shop door rolls up to show the next page. */
 export default function Template({ children }: { children: React.ReactNode }) {
-  const [ease] = useState(() => visited);
+  const [moved] = useState(() => visited);
   useEffect(() => { visited = true; }, []);
-  return <div className={ease ? "page-in" : undefined}>{children}</div>;
+  return (
+    <>
+      {moved && <div className="shop-door" aria-hidden />}
+      <Motion delay={moved ? 0.3 : 0.05}>{children}</Motion>
+    </>
+  );
 }
