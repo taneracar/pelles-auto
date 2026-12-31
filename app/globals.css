@@ -1,14 +1,13 @@
 @import "tailwindcss";
 
-/* Colours come from the shop: lift-post blue, white, and lift-arm yellow.
-   They are also the colours of a Pennsylvania plate. */
+/* Navy and gold carried over from the shop's previous website. */
 @theme inline {
-  --color-blue: #0a3f9c;
-  --color-deep: #072c70;
-  --color-sky: #dfe9fa;
-  --color-yellow: #ffcf1a;
-  --color-ink: #0d1b33;
-  --color-soft: #47556e;
+  --color-blue: #1e2939;
+  --color-deep: #101828;
+  --color-sky: #e8ecf2;
+  --color-yellow: #f0b100;
+  --color-ink: #101828;
+  --color-soft: #4a5565;
   --font-sans: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
   --ease-lift: cubic-bezier(0.22, 0.8, 0.24, 1);
 }
@@ -40,7 +39,7 @@
   }
   .btn:active { transform: scale(.98); }
   .btn-yellow { background: var(--color-yellow); color: var(--color-ink); }
-  .btn-yellow:hover { background: #ffdf5e; }
+  .btn-yellow:hover { background: #ffc52e; }
   .btn-line { box-shadow: inset 0 0 0 2px currentColor; }
   .btn-line:hover { background: #fff; color: var(--color-blue); }
   .btn[disabled] { opacity: .6; cursor: progress; }
@@ -89,7 +88,7 @@
 .lift .puffs circle { transform-box: fill-box; transform-origin: center; }
 .lift .fan, .lift .fan-round, .lift .spin { transform-box: fill-box; transform-origin: center; }
 .lift .notes path { fill: none; stroke: #fff; stroke-width: 2; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset .35s; }
-.lift .notes circle { fill: var(--color-yellow); stroke: #072c70; stroke-width: 2; opacity: 0; transition: opacity .2s; }
+.lift .notes circle { fill: var(--color-yellow); stroke: #101828; stroke-width: 2; opacity: 0; transition: opacity .2s; }
 .lift .notes text { fill: #fff; font-size: 23px; font-weight: 650; font-stretch: 106%; opacity: 0; transition: opacity .2s; }
 .lift .notes.on path { stroke-dashoffset: 0; transition: stroke-dashoffset .8s .35s var(--ease-lift); }
 .lift .notes.on circle { opacity: 1; transition-delay: .3s; }
@@ -140,7 +139,7 @@
 /* Between pages, a shop door rolls up. */
 .shop-door {
   position: fixed; inset: 76px 0 0; z-index: 40; pointer-events: none; visibility: hidden;
-  background: repeating-linear-gradient(#0a3f9c 0 52px, #083580 52px 55px);
+  background: repeating-linear-gradient(#1e2939 0 52px, #182130 52px 55px);
   border-bottom: 10px solid var(--color-yellow);
   animation: door .85s .05s cubic-bezier(.7, 0, .2, 1) both;
 }

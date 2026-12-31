@@ -45,10 +45,10 @@ const wheels = [255, 735];
 function Wheel({ x, lit }: { x: number; lit: boolean }) {
   return (
     <g transform={`translate(${x} ${HUB})`}>
-      <circle r="60" fill="#04183f" />
+      <circle r="60" fill="#0d131c" />
       <circle r="60" fill="none" stroke="#fff" strokeWidth="3" />
       <circle r="54" fill="none" stroke="#fff" strokeOpacity=".22" strokeWidth="6" strokeDasharray="4 5" />
-      <circle r="45" fill="#0b3078" stroke="#fff" strokeOpacity=".7" strokeWidth="2" />
+      <circle r="45" fill="#1a2637" stroke="#fff" strokeOpacity=".7" strokeWidth="2" />
       <g className={`part ${lit ? "on" : ""}`}>
         <circle r="34" className="solid" />
         <circle r="29" strokeDasharray="2 7" />
@@ -56,7 +56,7 @@ function Wheel({ x, lit }: { x: number; lit: boolean }) {
       </g>
       <g className="spin" stroke="#fff" strokeOpacity=".85" strokeWidth="3" strokeLinecap="round" fill="none">
         {[0, 72, 144, 216, 288].map((a) => <path key={a} transform={`rotate(${a})`} d="M-4 -11L-9 -43M4 -11L9 -43" />)}
-        <circle r="10" fill="#0b3078" />
+        <circle r="10" fill="#1a2637" />
         {[36, 108, 180, 252, 324].map((a) => <circle key={a} transform={`rotate(${a})`} cy="-15" r="1.4" />)}
       </g>
     </g>
@@ -80,16 +80,16 @@ export function CarOnLift({
     <svg viewBox={viewBox} role="img" aria-label={label} data-active={active} className="lift h-full w-full">
       <defs>
         <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#fff" /><stop offset=".42" stopColor="#dbe6f8" /><stop offset=".55" stopColor="#a9bfe4" /><stop offset="1" stopColor="#7f9bcb" />
+          <stop offset="0" stopColor="#fff" /><stop offset=".42" stopColor="#dbe6f8" /><stop offset=".55" stopColor="#a9bfe4" /><stop offset="1" stopColor="#95a2b5" />
         </linearGradient>
         <linearGradient id="glass" x1="0" y1="0" x2=".4" y2="1">
-          <stop offset="0" stopColor="#5f8fdd" /><stop offset="1" stopColor="#0c2c68" />
+          <stop offset="0" stopColor="#849ab8" /><stop offset="1" stopColor="#182230" />
         </linearGradient>
         <linearGradient id="post" x1="0" x2="1">
-          <stop offset="0" stopColor="#4a88f2" /><stop offset=".3" stopColor="#2464d6" /><stop offset="1" stopColor="#123f97" />
+          <stop offset="0" stopColor="#7b98c1" /><stop offset=".3" stopColor="#5877a2" /><stop offset="1" stopColor="#233246" />
         </linearGradient>
         <linearGradient id="beam" x1="1" x2="0">
-          <stop offset="0" stopColor="#ffe27a" stopOpacity=".75" /><stop offset="1" stopColor="#ffe27a" stopOpacity="0" />
+          <stop offset="0" stopColor="#ffd566" stopOpacity=".75" /><stop offset="1" stopColor="#ffd566" stopOpacity="0" />
         </linearGradient>
       </defs>
 
@@ -102,33 +102,33 @@ export function CarOnLift({
         <ellipse cx="876" cy="674" rx="40" ry="15" /><ellipse cx="876" cy="674" rx="19" ry="6" />
         <path d="M700 90V60M660 104H740L752 118H648Z" /><path d="M300 90V60M260 104H340L352 118H248Z" />
       </g>
-      <ellipse className="shadow" cx="495" cy="740" rx="430" ry="13" fill="#031536" fillOpacity=".55" />
+      <ellipse className="shadow" cx="495" cy="740" rx="430" ry="13" fill="#0b1118" fillOpacity=".55" />
 
       {/* post */}
       <rect x="462" y="92" width="76" height="640" rx="3" fill="url(#post)" />
-      <rect x="486" y="100" width="28" height="626" fill="#0a2f78" />
-      <path d="M500 104V722" stroke="#8fb4f5" strokeWidth="4" strokeDasharray="7 6" />
-      <g fill="#0a2f78">{Array.from({ length: 13 }, (_, i) => <rect key={i} x="468" y={140 + i * 44} width="10" height="16" rx="2" />)}</g>
-      <path d="M452 92H548V80H452Z" fill="#4a88f2" />
-      <path d="M420 740H580L566 726H434Z" fill="#123f97" />
-      <g fill="#8fb4f5"><circle cx="446" cy="733" r="3" /><circle cx="554" cy="733" r="3" /></g>
-      <rect x="540" y="300" width="26" height="62" rx="5" fill="#123f97" stroke="#4a88f2" strokeWidth="2" />
-      <path d="M546 316H560M546 326H560" stroke="#8fb4f5" strokeWidth="2.5" />
+      <rect x="486" y="100" width="28" height="626" fill="#1a2637" />
+      <path d="M500 104V722" stroke="#adbed7" strokeWidth="4" strokeDasharray="7 6" />
+      <g fill="#1a2637">{Array.from({ length: 13 }, (_, i) => <rect key={i} x="468" y={140 + i * 44} width="10" height="16" rx="2" />)}</g>
+      <path d="M452 92H548V80H452Z" fill="#7b98c1" />
+      <path d="M420 740H580L566 726H434Z" fill="#233246" />
+      <g fill="#adbed7"><circle cx="446" cy="733" r="3" /><circle cx="554" cy="733" r="3" /></g>
+      <rect x="540" y="300" width="26" height="62" rx="5" fill="#233246" stroke="#7b98c1" strokeWidth="2" />
+      <path d="M546 316H560M546 326H560" stroke="#adbed7" strokeWidth="2.5" />
 
       <g className="car" transform={`translate(0 ${y})`}>
         {/* carriage and telescoping arms */}
-        <rect x="452" y="424" width="96" height="104" rx="7" fill="#0c3b8d" stroke="#4a88f2" strokeWidth="3" />
-        <g fill="#8fb4f5"><circle cx="464" cy="436" r="3.5" /><circle cx="536" cy="436" r="3.5" /><circle cx="464" cy="516" r="3.5" /><circle cx="536" cy="516" r="3.5" /></g>
-        <g stroke="#b98f00" strokeWidth="2" strokeLinejoin="round">
-          <path d="M470 492L366 484V497L470 512Z M530 492L624 484V497L530 512Z" fill="#ffcf1a" />
-          <path d="M392 486L344 482V494L392 499Z M598 486L646 482V494L598 499Z" fill="#ffe27a" />
-          <path d="M344 474H368V484H344Z M622 474H646V484H622Z" fill="#ffcf1a" />
+        <rect x="452" y="424" width="96" height="104" rx="7" fill="#1f2d40" stroke="#7b98c1" strokeWidth="3" />
+        <g fill="#adbed7"><circle cx="464" cy="436" r="3.5" /><circle cx="536" cy="436" r="3.5" /><circle cx="464" cy="516" r="3.5" /><circle cx="536" cy="516" r="3.5" /></g>
+        <g stroke="#8a6500" strokeWidth="2" strokeLinejoin="round">
+          <path d="M470 492L366 484V497L470 512Z M530 492L624 484V497L530 512Z" fill="#f0b100" />
+          <path d="M392 486L344 482V494L392 499Z M598 486L646 482V494L598 499Z" fill="#ffd566" />
+          <path d="M344 474H368V484H344Z M622 474H646V484H622Z" fill="#f0b100" />
         </g>
-        <path d="M341 466H371V474H341Z M619 466H649V474H619Z" fill="#04183f" />
+        <path d="M341 466H371V474H341Z M619 466H649V474H619Z" fill="#0d131c" />
 
         {/* see-through body */}
-        <path className="shell" d={BODY} fill="#1550bd" fillOpacity=".72" stroke="#fff" strokeWidth="3.5" strokeLinejoin="round" />
-        <g fill="#cfe0ff" fillOpacity=".16" stroke="#fff" strokeOpacity=".75" strokeWidth="2.5" strokeLinejoin="round">{GLASS.map((d) => <path key={d} d={d} />)}</g>
+        <path className="shell" d={BODY} fill="#3a4d68" fillOpacity=".72" stroke="#fff" strokeWidth="3.5" strokeLinejoin="round" />
+        <g fill="#dde5f1" fillOpacity=".16" stroke="#fff" strokeOpacity=".75" strokeWidth="2.5" strokeLinejoin="round">{GLASS.map((d) => <path key={d} d={d} />)}</g>
         <g fill="none" stroke="#fff" strokeOpacity=".28" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
           <path d={DOORS} />
           {/* seats, wheel, driveline */}
@@ -193,15 +193,15 @@ export function CarOnLift({
         <g className="paint" style={{ opacity: xray ? 0 : 1 }}>
           <path d={BODY} fill="url(#paint)" stroke="#fff" strokeWidth="2" strokeLinejoin="round" />
           <path d="M150 372C330 352 660 350 896 372C900 380 902 388 902 394C660 372 330 374 112 398C116 386 128 378 150 372Z" fill="#fff" fillOpacity=".55" />
-          <path d="M326 446H664V460H326Z" fill="#33508a" fillOpacity=".5" />
-          <g fill="url(#glass)" stroke="#0c2c68" strokeWidth="2.5" strokeLinejoin="round">{GLASS.map((d) => <path key={d} d={d} />)}</g>
+          <path d="M326 446H664V460H326Z" fill="#4c5b71" fillOpacity=".5" />
+          <g fill="url(#glass)" stroke="#182230" strokeWidth="2.5" strokeLinejoin="round">{GLASS.map((d) => <path key={d} d={d} />)}</g>
           <path d="M452 288L426 323H462L494 272ZM612 264L596 323H610L628 265Z" fill="#fff" fillOpacity=".25" />
-          <path d={DOORS} fill="none" stroke="#33508a" strokeOpacity=".7" strokeWidth="2" strokeLinecap="round" />
-          <path d="M518 362h34v7h-34zM652 362h34v7h-34z" fill="#fff" stroke="#33508a" strokeOpacity=".6" strokeWidth="1.5" />
-          <path d="M398 324C388 312 396 304 412 306C420 308 422 318 418 326Z" fill="#c4d4ef" stroke="#33508a" strokeWidth="1.5" />
-          <path d={HEADLAMP} fill="#fff8dc" stroke="#33508a" strokeWidth="2" /><path d={TAILLAMP} fill="#d8362a" stroke="#7c1a12" strokeWidth="1.5" />
-          <path d="M92 404H124L120 424H91ZM98 440H150L146 448H100Z" fill="#0c2c68" />
-          <path d="M880 440H902L899 450H880Z" fill="#33508a" />
+          <path d={DOORS} fill="none" stroke="#4c5b71" strokeOpacity=".7" strokeWidth="2" strokeLinecap="round" />
+          <path d="M518 362h34v7h-34zM652 362h34v7h-34z" fill="#fff" stroke="#4c5b71" strokeOpacity=".6" strokeWidth="1.5" />
+          <path d="M398 324C388 312 396 304 412 306C420 308 422 318 418 326Z" fill="#c4d4ef" stroke="#4c5b71" strokeWidth="1.5" />
+          <path d={HEADLAMP} fill="#fff8dc" stroke="#4c5b71" strokeWidth="2" /><path d={TAILLAMP} fill="#d8362a" stroke="#7c1a12" strokeWidth="1.5" />
+          <path d="M92 404H124L120 424H91ZM98 440H150L146 448H100Z" fill="#182230" />
+          <path d="M880 440H902L899 450H880Z" fill="#4c5b71" />
         </g>
         <g className="wheels">{wheels.map((x, i) => <g key={x} className={i === 0 ? "front-wheel" : undefined}><Wheel x={x} lit={active === "maintenance"} /></g>)}</g>
 

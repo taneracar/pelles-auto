@@ -17,4 +17,4 @@ Website for Pelle's Automotive (auto repair shop). Static pages, no backend; bot
 - **Lift scene**: `CarOnLift.tsx` is the drawing (one group per service, lit by `active`), `LiftScene.tsx` moves it with the scroll on the home page, `CloseUp.tsx` zooms in on one system on the services page.
 - **Motion**: GSAP (ScrollTrigger, SplitText) driven by data attributes; see the list at the top of `components/Motion.tsx`. Lenis does the smooth scrolling. `template.tsx` plays the shop-door transition between pages. Everything is off under reduced motion and nothing stays hidden if the script fails.
 - **Logo**: `components/Logo.tsx`, redrawn as vectors. Files for other uses are `public/logo.svg` (white) and `public/logo-blue.svg`.
-- **Look**: lift blue, white and lift-arm yellow, Archivo in a wide cut. Tokens are in `app/globals.css`.
+- **Look**: navy and gold from the previous website, plus white, Archivo in a wide cut. Tokens are in `app/globals.css`.

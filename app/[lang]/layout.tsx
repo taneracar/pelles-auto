@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   icons: { icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/favicon.svg", type: "image/svg+xml" }], apple: "/apple-touch-icon.png" },
 };
-export const viewport: Viewport = { themeColor: "#0a3f9c" };
+export const viewport: Viewport = { themeColor: "#1e2939" };
 
 export const generateStaticParams = () => langs.map((lang) => ({ lang }));
 
