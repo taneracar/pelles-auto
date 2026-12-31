@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.pellesautomotive.net/sitemap.xml
+Sitemap: https://www.pellesautomotive.com/sitemap.xml

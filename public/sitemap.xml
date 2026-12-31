@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.pellesautomotive.net/</loc>
+    <loc>https://www.pellesautomotive.com/</loc>
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://www.pellesautomotive.net/services</loc>
+    <loc>https://www.pellesautomotive.com/services</loc>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.pellesautomotive.net/appointments</loc>
+    <loc>https://www.pellesautomotive.com/appointments</loc>
     <priority>0.90</priority>
   </url>
    <url>
-    <loc>https://www.pellesautomotive.net/contact_us</loc>
+    <loc>https://www.pellesautomotive.com/contact_us</loc>
     <priority>0.90</priority>
   </url>
    <url>
-    <loc>https://www.pellesautomotive.net/testimonials</loc>
+    <loc>https://www.pellesautomotive.com/testimonials</loc>
     <priority>0.90</priority>
   </url>
 </urlset>

@@ -11,7 +11,7 @@ const Home = () => {
     <>
       <Helmet>
         <title>{t("helmet.home.title")}</title>
-        <link rel="canonical" href="https://www.pellesautomotive.net/" />
+        <link rel="canonical" href="https://www.pellesautomotive.com/" />
         <meta name="description" content={t("helmet.home.description")} />
         <meta property="og:title" content={t("helmet.home.ogTitle")} />
         <meta
@@ -19,7 +19,7 @@ const Home = () => {
           content={t("helmet.home.ogDescription")}
         />
         <meta property="og:image" content="/logo.svg" />
-        <meta property="og:url" content="https://www.pellesautomotive.net/" />
+        <meta property="og:url" content="https://www.pellesautomotive.com/" />
       </Helmet>
 
       <Hero />
