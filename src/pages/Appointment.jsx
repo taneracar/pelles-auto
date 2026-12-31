@@ -156,7 +156,7 @@ const Appointment = () => {
         <title>{t("helmet.appointments.title")}</title>
         <link
           rel="canonical"
-          href="https://www.pellesautomotive.net/appointments"
+          href="https://www.pellesautomotive.com/appointments"
         />
         <meta
           name="description"
@@ -170,7 +170,7 @@ const Appointment = () => {
         <meta property="og:image" content="/logo.svg" />
         <meta
           property="og:url"
-          content="https://www.pellesautomotive.net/appointments"
+          content="https://www.pellesautomotive.com/appointments"
         />
       </Helmet>
 

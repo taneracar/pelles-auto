@@ -63,7 +63,7 @@ const Contact = () => {
     <>
       <Helmet>
         <title>{t("helmet.contact.title")}</title>
-        <link rel="canonical" href="https://www.pellesautomotive.net/contact" />
+        <link rel="canonical" href="https://www.pellesautomotive.com/contact_us" />
         <meta name="description" content={t("helmet.contact.description")} />
         <meta property="og:title" content={t("helmet.contact.ogTitle")} />
         <meta
@@ -73,7 +73,7 @@ const Contact = () => {
         <meta property="og:image" content="/logo.svg" />
         <meta
           property="og:url"
-          content="https://www.pellesautomotive.net/contact"
+          content="https://www.pellesautomotive.com/contact_us"
         />
       </Helmet>
 

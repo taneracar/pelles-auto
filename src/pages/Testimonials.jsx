@@ -10,7 +10,7 @@ const Testimonials = () => {
         <title>{t("helmet.testimonials.title")}</title>
         <link
           rel="canonical"
-          href="https://www.pellesautomotive.net/testimonials"
+          href="https://www.pellesautomotive.com/testimonials"
         />
         <meta
           name="description"
@@ -24,7 +24,7 @@ const Testimonials = () => {
         <meta property="og:image" content="/logo.svg" />
         <meta
           property="og:url"
-          content="https://www.pellesautomotive.net/testimonials"
+          content="https://www.pellesautomotive.com/testimonials"
         />
       </Helmet>
 

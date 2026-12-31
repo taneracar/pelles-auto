@@ -26,7 +26,7 @@ const Services = () => {
         <title>{t("helmet.services.title")}</title>
         <link
           rel="canonical"
-          href="https://www.pellesautomotive.net/services"
+          href="https://www.pellesautomotive.com/services"
         />
         <meta name="description" content={t("helmet.services.description")} />
         <meta property="og:title" content={t("helmet.services.ogTitle")} />
@@ -37,7 +37,7 @@ const Services = () => {
         <meta property="og:image" content="/logo.svg" />
         <meta
           property="og:url"
-          content="https://www.pellesautomotive.net/services"
+          content="https://www.pellesautomotive.com/services"
         />
       </Helmet>
       <div className="bg-gray-50 py-12 px-4 md:px-16">
